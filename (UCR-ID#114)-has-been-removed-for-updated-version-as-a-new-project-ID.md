@@ -1,5 +1,4 @@
-Welcome to the Project-114 wiki!
-The proposed project activity involves construction and operation of Small-Scale hydel projects in the state of Andhra Pradesh in India. The project activity has been essentially conceived to generate clean energy by utilizing the hydro potential of the water flowing in the Somsila irrigation channel. This in turn will lead to reduction of greenhouse gas (GHG) emissions by an estimated 31,536 Tonnes CO2e/year during the crediting period.
+Date removed 12/05/2022
 _____________________
 ![](https://www.ucarbonregistry.io/images/frontend/images/logo.png)
 ## India's Fastest, Low Cost and Simple Carbon & Water Credits Protocol
